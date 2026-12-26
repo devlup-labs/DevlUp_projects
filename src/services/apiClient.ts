@@ -1,8 +1,9 @@
 import axios from 'axios';
+import { backendUrl } from './backendUrl';
 
 // Create an Axios instance pointing to the FastAPI backend
 const apiClient = axios.create({
-  baseURL: import.meta.env.VITE_API_URL,
+  baseURL: backendUrl,
   headers: {
     'Content-Type': 'application/json',
   },

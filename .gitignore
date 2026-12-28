@@ -21,3 +21,4 @@ sketch
 venv/
 
 # End of https://www.toptal.com/developers/gitignore/api/react
+.vercel
